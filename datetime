@@ -1,0 +1,15 @@
+from datetime import datetime
+
+# 現在の日時を取得
+current_time = datetime.now()
+print("現在の日時:", current_time)
+
+# 日付と時刻を指定してdatetimeオブジェクトを作成
+specific_time = datetime(2025, 10, 15, 14, 0)  # 2025年10月15日 14:00
+print("指定した日時:", specific_time)
+
+# 現在の日時と指定した日時を比較
+if current_time < specific_time:
+    print("指定した日時は未来です。")
+else:
+    print("指定した日時は過去です。")
